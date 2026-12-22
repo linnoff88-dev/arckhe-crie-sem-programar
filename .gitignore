@@ -5,4 +5,4 @@ longrun/
 handoffs/
 .ciclo.json
 *.log
-guia/assets/*.png
+guia/assets/# *.png

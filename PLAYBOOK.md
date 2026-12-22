@@ -42,7 +42,7 @@ crie/
 
 ```bash
 mkdir crie && cd crie
-git clone https://github.com/inematds/crie-sem-programar
+git clone https://github.com/linnoff88-dev/arckhe-crie-sem-programar
 mkdir meu-jogo
 cd crie-sem-programar
 python3 -m unittest discover -s tests

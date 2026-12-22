@@ -1,6 +1,6 @@
 # 🎮 Crea sin programar
 
-[![Crea sin programar: cuatro movimientos para que tú también crees con IA](guia/assets/banner-es.jpg)](https://inematds.github.io/crie-sem-programar/guia/es/)
+[![Crea sin programar: cuatro movimientos para que tú también crees con IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,13 +10,13 @@ Un kit gratuito para quien tiene una idea para un juego, una página o una aplic
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y paso a paso): **https://inematds.github.io/crie-sem-programar/guia/es/**
+Guía completa (página de presentación y paso a paso): **https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/es/**
 
 ## Tres perspectivas
 
 | Perspectiva | Dónde | Para qué |
 |---|---|---|
-| **Roadmap (ruta)** | [la guía](https://inematds.github.io/crie-sem-programar/guia/es/) | entender los 4 movimientos y qué ocurrió de verdad en la transmisión |
+| **Roadmap (ruta)** | [la guía](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/es/) | entender los 4 movimientos y qué ocurrió de verdad en la transmisión |
 | **Playbook** | [PLAYBOOK.es.md](PLAYBOOK.es.md) | pasar de una carpeta vacía a la primera versión que puedes abrir |
 | **Kit** | este repositorio | ejecutar `python3 -m kit <comando>` |
 
@@ -25,11 +25,11 @@ Guía completa (página de presentación y paso a paso): **https://inematds.gith
 Abre Claude Code o Codex en una carpeta vacía y pega lo siguiente:
 
 ```text
-Lee el repositorio https://github.com/inematds/crie-sem-programar (el README y la carpeta kit). No sé programar y quiero crear algo contigo. Habla con palabras sencillas y no instales ni cambies nada hasta que te diga que sí. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Luego sigue este orden: 1) hazme las 8 preguntas de la cuadrícula, una a la vez, y dime en qué esquina estoy; 2) pídeme que te cuente mi idea en una frase y usa el comando lugar para mostrarme dónde construirla, con los límites; 3) pregúntame cómo quiero que quede, acepta una captura de pantalla o un video corto, y usa el comando palavras para armar el pedido con los términos del oficio y explicarme cada uno; 4) inicia un ciclo y construye solo la versión más pequeña que pueda abrir, y dime cómo probarla en menos de un minuto; 5) espera a que te responda bien, mal o se rompió. Regístralo en el ciclo como bom, ruim o quebrou, en ese orden, y sigue el consejo del kit. Haz un cambio a la vez. Usa un solo agente. Si se rompe dos veces seguidas, vuelve a la última versión buena. Las respuestas del kit están en portugués. Tradúcelas al español para mí.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-crie-sem-programar (el README y la carpeta kit). No sé programar y quiero crear algo contigo. Habla con palabras sencillas y no instales ni cambies nada hasta que te diga que sí. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Luego sigue este orden: 1) hazme las 8 preguntas de la cuadrícula, una a la vez, y dime en qué esquina estoy; 2) pídeme que te cuente mi idea en una frase y usa el comando lugar para mostrarme dónde construirla, con los límites; 3) pregúntame cómo quiero que quede, acepta una captura de pantalla o un video corto, y usa el comando palavras para armar el pedido con los términos del oficio y explicarme cada uno; 4) inicia un ciclo y construye solo la versión más pequeña que pueda abrir, y dime cómo probarla en menos de un minuto; 5) espera a que te responda bien, mal o se rompió. Regístralo en el ciclo como bom, ruim o quebrou, en ese orden, y sigue el consejo del kit. Haz un cambio a la vez. Usa un solo agente. Si se rompe dos veces seguidas, vuelve a la última versión buena. Las respuestas del kit están en portugués. Tradúcelas al español para mí.
 ```
 
-- **¿Solo quieres ver cómo funciona sin instalar nada?** Prueba en el navegador las dos versiones del mismo juego, hechas con dos pedidos: [el vago](https://inematds.github.io/crie-sem-programar/exemplos/esquiva/vago.html) y [el que usa las palabras del oficio](https://inematds.github.io/crie-sem-programar/exemplos/esquiva/com-palavras.html).
-- **¿Dónde lo descargo?** El kit viene en una carpeta de archivos y no requiere instalador. Repositorio: **https://github.com/inematds/crie-sem-programar**
+- **¿Solo quieres ver cómo funciona sin instalar nada?** Prueba en el navegador las dos versiones del mismo juego, hechas con dos pedidos: [el vago](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/exemplos/esquiva/vago.html) y [el que usa las palabras del oficio](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/exemplos/esquiva/com-palavras.html).
+- **¿Dónde lo descargo?** El kit viene en una carpeta de archivos y no requiere instalador. Repositorio: **https://github.com/linnoff88-dev/arckhe-crie-sem-programar**
 
 ## Fuentes (consultadas el 22/12/2026)
 
@@ -43,7 +43,7 @@ Lee el repositorio https://github.com/inematds/crie-sem-programar (el README y l
 | [MindStudio](https://www.mindstudio.ai/blog/xqc-ai-vibe-coding-streamer) | nunca había oído hablar de Git cuando salió el tema en su chat (fuente secundaria) |
 | [Gizmodo, 14/12](https://gizmodo.com/streamer-xqc-is-rage-prompting-a-video-game-with-openais-help-he-should-probably-relax-2000852426) | crítica a la forma en que le gritaba a la IA |
 
-La cuadrícula de las 4 esquinas y el conteo de rieles son esquemas de INEMA para enseñar. El kit no es del streamer ni de las empresas citadas.
+La cuadrícula de las 4 esquinas y el conteo de rieles son esquemas de ARCKHÉ AI para enseñar. El kit no es del streamer ni de las empresas citadas.
 
 ---
 
@@ -53,7 +53,7 @@ Quién lo hace: 🧠 sesión (tú, con o sin la ayuda de la IA) · ⚙️ script
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/crie-sem-programar && cd crie-sem-programar` | 🧠 |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-crie-sem-programar && cd crie-sem-programar` | 🧠 |
 | 2 | Comprobar que todo funcione | `python3 -m unittest discover -s tests` → `Ran 31 tests … OK` (Se ejecutaron 31 pruebas … OK) | ⚙️ |
 | 3 | Descubrir tu esquina | `python3 -m kit grade` | 🧠 |
 | 4 | Elegir el lugar | `python3 -m kit lugar "un control de inventario para mi tienda"` | ⚙️ |
@@ -118,8 +118,8 @@ Los dos pedidos tienen el mismo comienzo y solo cambia la frase sobre la esquiva
 
 ## Guías relacionadas
 
-- [prompts10x](https://inematds.github.io/prompts10x/guia/) (pídele más a la IA con criterios claros) · [Revisión cruzada](https://inematds.github.io/revisao-cruzada/guia/) (una IA revisa el trabajo de otra)
+- [prompts10x](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/) (pídele más a la IA con criterios claros) · [Revisión cruzada](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/) (una IA revisa el trabajo de otra)
 
 ---
 
-Gratis en [inema.club](https://inema.club), directo en internet. Licencia MIT.
+Gratis en [arckhe](https://arckhe), directo en internet. Licencia MIT.

@@ -1,6 +1,6 @@
 # 🎮 Crie sem programar
 
-[![Crie sem programar: quatro movimentos para você também criar com IA](guia/assets/banner.jpg)](https://inematds.github.io/crie-sem-programar/guia/)
+[![Crie sem programar: quatro movimentos para você também criar com IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,13 +10,13 @@ Um kit gratuito para quem tem uma ideia de jogo, página ou aplicativo e nunca p
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/crie-sem-programar/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/**
 
 ## Três visões
 
 | Visão | Onde | Para quê |
 |---|---|---|
-| **Roadmap (trilha)** | [o guia](https://inematds.github.io/crie-sem-programar/guia/) | entender os 4 movimentos e o que foi fato na live |
+| **Roadmap (trilha)** | [o guia](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/) | entender os 4 movimentos e o que foi fato na live |
 | **Playbook** | [PLAYBOOK.md](PLAYBOOK.md) | da pasta vazia à primeira versão que abre |
 | **Kit** | este repositório | rodar: `python3 -m kit <comando>` |
 
@@ -25,11 +25,11 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/crie-sem-p
 Abra o Claude Code ou o Codex numa pasta vazia e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/crie-sem-programar (o README e a pasta kit). Eu não sei programar e quero criar algo com você. Fale em linguagem simples e não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois siga nesta ordem: 1) faça comigo as 8 perguntas da grade, uma por vez, e me diga em que canto estou; 2) pergunte a minha ideia em uma frase e use o comando lugar para me mostrar onde construir, com os limites; 3) pergunte como eu quero que fique, aceite print ou vídeo curto, e use o comando palavras para montar o pedido com os termos do ofício, explicando cada um; 4) comece um ciclo e construa só a menor versão que eu consiga abrir, dizendo como eu testo em menos de um minuto; 5) espere eu responder bom, ruim ou quebrou, anote no ciclo e siga o conselho dele. Faça uma mudança por vez. Use um agente só. Se quebrar duas vezes seguidas, volte à última versão boa.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-crie-sem-programar (o README e a pasta kit). Eu não sei programar e quero criar algo com você. Fale em linguagem simples e não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois siga nesta ordem: 1) faça comigo as 8 perguntas da grade, uma por vez, e me diga em que canto estou; 2) pergunte a minha ideia em uma frase e use o comando lugar para me mostrar onde construir, com os limites; 3) pergunte como eu quero que fique, aceite print ou vídeo curto, e use o comando palavras para montar o pedido com os termos do ofício, explicando cada um; 4) comece um ciclo e construa só a menor versão que eu consiga abrir, dizendo como eu testo em menos de um minuto; 5) espere eu responder bom, ruim ou quebrou, anote no ciclo e siga o conselho dele. Faça uma mudança por vez. Use um agente só. Se quebrar duas vezes seguidas, volte à última versão boa.
 ```
 
-- **Quer só ver, sem instalar?** Jogue no navegador o mesmo jogo feito com dois pedidos: [o vago](https://inematds.github.io/crie-sem-programar/exemplos/esquiva/vago.html) e [o com as palavras](https://inematds.github.io/crie-sem-programar/exemplos/esquiva/com-palavras.html).
-- **Onde baixar?** Não há instalador: o kit é uma pasta de arquivos. Repositório: **https://github.com/inematds/crie-sem-programar**
+- **Quer só ver, sem instalar?** Jogue no navegador o mesmo jogo feito com dois pedidos: [o vago](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/exemplos/esquiva/vago.html) e [o com as palavras](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/exemplos/esquiva/com-palavras.html).
+- **Onde baixar?** Não há instalador: o kit é uma pasta de arquivos. Repositório: **https://github.com/linnoff88-dev/arckhe-crie-sem-programar**
 
 ## Baseado em (consultado em 22/12/2026)
 
@@ -43,7 +43,7 @@ Leia o repositório https://github.com/inematds/crie-sem-programar (o README e a
 | [MindStudio](https://www.mindstudio.ai/blog/xqc-ai-vibe-coding-streamer) | ele nunca tinha ouvido falar de Git quando o assunto apareceu no chat (fonte secundária) |
 | [Gizmodo, 14/12](https://gizmodo.com/streamer-xqc-is-rage-prompting-a-video-game-with-openais-help-he-should-probably-relax-2000852426) | a crítica ao jeito de gritar com a IA |
 
-A grade dos 4 cantos e a contagem de trilhos são esquemas do INEMA para ensinar. O kit não é do streamer nem das empresas citadas.
+A grade dos 4 cantos e a contagem de trilhos são esquemas do ARCKHÉ AI para ensinar. O kit não é do streamer nem das empresas citadas.
 
 ---
 
@@ -53,7 +53,7 @@ Quem faz: 🧠 sessão (você, com ou sem a IA ao lado) · ⚙️ script · 🤖
 
 | # | Passo | Comando | Quem |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/crie-sem-programar && cd crie-sem-programar` | 🧠 |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/arckhe-crie-sem-programar && cd crie-sem-programar` | 🧠 |
 | 2 | Conferir que está tudo certo | `python3 -m unittest discover -s tests` → `Ran 31 tests … OK` | ⚙️ |
 | 3 | Descobrir o seu canto | `python3 -m kit grade` | 🧠 |
 | 4 | Escolher o lugar | `python3 -m kit lugar "controle de estoque da loja"` | ⚙️ |
@@ -113,8 +113,8 @@ Os dois pedidos têm o mesmo começo e mudam só a frase da esquiva (`exemplos/e
 
 ## Guias relacionados
 
-- [prompts10x](https://inematds.github.io/prompts10x/guia/) (peça mais à IA, com régua) · [Revisão cruzada](https://inematds.github.io/revisao-cruzada/guia/) (uma IA confere a outra)
+- [prompts10x](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/) (peça mais à IA, com régua) · [Revisão cruzada](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/) (uma IA confere a outra)
 
 ---
 
-Grátis no [inema.club](https://inema.club), direto na internet. Licença MIT.
+Grátis no [arckhe](https://github.com/linnoff88-dev/arckhe-crie-sem-programar), direto na internet. Licença MIT.

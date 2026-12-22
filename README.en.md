@@ -1,6 +1,6 @@
 # 🎮 Create without coding
 
-[![Create without coding: four moves to help you create with AI](guia/assets/banner-en.jpg)](https://inematds.github.io/crie-sem-programar/guia/en/)
+[![Create without coding: four moves to help you create with AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,13 +10,13 @@ A free kit for anyone who has an idea for a game, a web page, or an app and has 
 
 ## 📖 User guide
 
-The full guide, including the landing page and step-by-step instructions, is at **https://inematds.github.io/crie-sem-programar/guia/en/**
+The full guide, including the landing page and step-by-step instructions, is at **https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/en/**
 
 ## Three views
 
 | View | Where | What it's for |
 |---|---|---|
-| **Roadmap (learning path)** | [the guide](https://inematds.github.io/crie-sem-programar/guia/en/) | understand the 4 moves and what happened on the livestream |
+| **Roadmap (learning path)** | [the guide](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/en/) | understand the 4 moves and what happened on the livestream |
 | **Playbook** | [PLAYBOOK.en.md](PLAYBOOK.en.md) | go from an empty folder to the first version you can open |
 | **Kit** | this repository | run `python3 -m kit <comando>` |
 
@@ -25,11 +25,11 @@ The full guide, including the landing page and step-by-step instructions, is at 
 Open Claude Code or Codex in an empty folder and paste the following.
 
 ```text
-Read the repository at https://github.com/inematds/crie-sem-programar (the README and the kit folder). I don't know how to code, and I want to create something with you. Use plain language and wait for my approval before installing or changing anything. Once I say yes, download the kit to one of my folders, run the tests, and show me that they passed. Then follow these steps in order: 1) Ask me the 8 grid questions one at a time and tell me which corner I'm in. 2) Ask me to describe my idea in one sentence, then use the lugar command to show me where I can build it and explain the limits. 3) Ask me what I want the result to look like, accept a screenshot or short video, and use the palavras command to write the prompt with the terms of the trade, explaining each one. 4) Start a cycle and build only the smallest version I can open. Tell me how to test it in under a minute. 5) Wait for me to say good, bad, or broken. Record it in the cycle as bom, ruim, or quebrou, and follow the kit's advice. Make one change at a time. Use one agent only. If it breaks twice in a row, roll back to the last working version. The kit's responses are in Portuguese. Translate them into English for me.
+Read the repository at https://github.com/linnoff88-dev/arckhe-crie-sem-programar (the README and the kit folder). I don't know how to code, and I want to create something with you. Use plain language and wait for my approval before installing or changing anything. Once I say yes, download the kit to one of my folders, run the tests, and show me that they passed. Then follow these steps in order: 1) Ask me the 8 grid questions one at a time and tell me which corner I'm in. 2) Ask me to describe my idea in one sentence, then use the lugar command to show me where I can build it and explain the limits. 3) Ask me what I want the result to look like, accept a screenshot or short video, and use the palavras command to write the prompt with the terms of the trade, explaining each one. 4) Start a cycle and build only the smallest version I can open. Tell me how to test it in under a minute. 5) Wait for me to say good, bad, or broken. Record it in the cycle as bom, ruim, or quebrou, and follow the kit's advice. Make one change at a time. Use one agent only. If it breaks twice in a row, roll back to the last working version. The kit's responses are in Portuguese. Translate them into English for me.
 ```
 
-- **Just want to try it without installing anything?** Play the same game in your browser, built from two prompts: [the vague one](https://inematds.github.io/crie-sem-programar/exemplos/esquiva/vago.html) and [the one that uses the terms of the trade](https://inematds.github.io/crie-sem-programar/exemplos/esquiva/com-palavras.html).
-- **Where can I download it?** The kit comes as a folder of files and needs no installer. The repository is at **https://github.com/inematds/crie-sem-programar**
+- **Just want to try it without installing anything?** Play the same game in your browser, built from two prompts: [the vague one](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/exemplos/esquiva/vago.html) and [the one that uses the terms of the trade](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/exemplos/esquiva/com-palavras.html).
+- **Where can I download it?** The kit comes as a folder of files and needs no installer. The repository is at **https://github.com/linnoff88-dev/arckhe-crie-sem-programar**
 
 ## Sources (accessed on December 22, 2026)
 
@@ -43,7 +43,7 @@ Read the repository at https://github.com/inematds/crie-sem-programar (the READM
 | [MindStudio](https://www.mindstudio.ai/blog/xqc-ai-vibe-coding-streamer) | he had never heard of Git when it came up in his chat (secondary source) |
 | [Gizmodo, December 14](https://gizmodo.com/streamer-xqc-is-rage-prompting-a-video-game-with-openais-help-he-should-probably-relax-2000852426) | criticism of how the streamer yelled at the AI |
 
-INEMA created the 4-corner grid and the guardrail count for teaching. INEMA developed the kit independently of the streamer and the companies mentioned.
+ARCKHÉ AI created the 4-corner grid and the guardrail count for teaching. ARCKHÉ AI developed the kit independently of the streamer and the companies mentioned.
 
 ---
 
@@ -53,7 +53,7 @@ INEMA created the 4-corner grid and the guardrail count for teaching. INEMA deve
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/crie-sem-programar && cd crie-sem-programar` | 🧠 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-crie-sem-programar && cd crie-sem-programar` | 🧠 |
 | 2 | Check that everything works | `python3 -m unittest discover -s tests` → `Ran 31 tests … OK` | ⚙️ |
 | 3 | Find your corner | `python3 -m kit grade` | 🧠 |
 | 4 | Choose where to build | `python3 -m kit lugar "a tool to track my store inventory"` | ⚙️ |
@@ -115,8 +115,8 @@ The two prompts start the same way and differ only in how they describe the dodg
 
 ## Related guides
 
-- [prompts10x](https://inematds.github.io/prompts10x/guia/) (ask more of AI and set clear criteria) · [Cross-review](https://inematds.github.io/revisao-cruzada/guia/) (have one AI check another's work)
+- [prompts10x](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/) (ask more of AI and set clear criteria) · [Cross-review](https://linnoff88-dev.github.io/arckhe-crie-sem-programar/guia/) (have one AI check another's work)
 
 ---
 
-Free to use online at [inema.club](https://inema.club). MIT License.
+Free to use online at [arckhe](https://arckhe). MIT License.

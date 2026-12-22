@@ -1,6 +1,6 @@
 """grade: onde você está. Duas réguas (trilhos do lugar × rapidez do teste), quatro cantos, um próximo passo.
 
-É um esquema didático do INEMA para decidir o que mudar primeiro. Não é medição nem teste científico.
+É um esquema didático do ARCKHÉ AI para decidir o que mudar primeiro. Não é medição nem teste científico.
 """
 from .ciclo import ErroDeUso
 
